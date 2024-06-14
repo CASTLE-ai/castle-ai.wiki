@@ -23,3 +23,6 @@
 7. 選擇 Add Server Video 中出現的影片 (Google Drive 根目錄上的 .mp4 & .mov & .avi 影片)，完成新增，目前只支援一個 video 的新增，多 video 可能會有 bug。
 
 
+
+不要使用相同的cluster name 。
+update_select_cluster_list
